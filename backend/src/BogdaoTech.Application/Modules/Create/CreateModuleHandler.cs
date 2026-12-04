@@ -22,7 +22,7 @@ namespace BogdaoTech.Application.Modules.CreateModules
             _logger = logger;
         }
         public async Task<Result<Guid, Error>> HandlerAsync(
-            CreateModuleRequest request, 
+            CreateModuleCommand request, 
             CancellationToken cancellationToken = default)
         {
             var title = Title.Create(request.Title).Value;
