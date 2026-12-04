@@ -6,7 +6,7 @@ public record AddIssueCommand(
     Guid ModuleId, 
     string Title,
     string Description,
-    IEnumerable<CreateFileDto> Files
+    IEnumerable<CreateFileCommand> Files
     );
 
-public record CreateFileDto(Stream Content, string FIleName);
+public record CreateFileCommand(Stream Content, string FIleName);

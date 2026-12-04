@@ -1,5 +1,3 @@
-using System;
-
 namespace BogdaoTech.API.Contracts;
 
 public record AddIssueRequest(

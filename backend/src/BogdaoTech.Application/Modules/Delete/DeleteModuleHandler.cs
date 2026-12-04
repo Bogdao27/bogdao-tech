@@ -27,7 +27,7 @@ namespace BogdaoTech.Application.Modules.Delete
         }
 
         public async Task<Result<Guid, Error>> HandlerAsync(
-            DeleteModuleRequest request,
+            DeleteModuleCommand request,
             CancellationToken cancellationToken = default)
         {
             var moduleResult = await _modulesRepository

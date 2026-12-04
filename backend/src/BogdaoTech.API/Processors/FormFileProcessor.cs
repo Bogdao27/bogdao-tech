@@ -5,14 +5,14 @@ namespace BogdaoTech.API.Processors;
 
 public class FormFileProcessor : IAsyncDisposable
 {
-    private readonly List<CreateFileDto> _fileDtos = [];
+    private readonly List<CreateFileCommand> _fileDtos = [];
 
-    public List<CreateFileDto> Process(IFormFileCollection files)
+    public List<CreateFileCommand> Process(IFormFileCollection files)
     {
         foreach (var file in files)
         {
             var stream = file.OpenReadStream();
-            var fileDto = new CreateFileDto(stream, file.FileName);
+            var fileDto = new CreateFileCommand(stream, file.FileName);
             _fileDtos.Add(fileDto);
         }
 

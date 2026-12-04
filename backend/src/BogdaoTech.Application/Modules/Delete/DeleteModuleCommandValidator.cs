@@ -2,9 +2,9 @@ using FluentValidation;
 
 namespace BogdaoTech.Application.Modules.Delete
 {
-    public class DeleteModuleRequestValidator : AbstractValidator<DeleteModuleRequest>
+    public class DeleteModuleCommandValidator : AbstractValidator<DeleteModuleCommand>
     {
-        public DeleteModuleRequestValidator()
+        public DeleteModuleCommandValidator()
         {
             RuleFor(d => d.ModuleId).NotEmpty();
         }

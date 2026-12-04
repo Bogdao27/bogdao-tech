@@ -1,15 +1,12 @@
 using BogdaoTech.API.Contracts;
 using BogdaoTech.API.Extensions;
 using BogdaoTech.API.Processors;
-using BogdaoTech.API.Response;
 using BogdaoTech.Application.Modules.AddIssue;
 using BogdaoTech.Application.Modules.CreateModules;
 using BogdaoTech.Application.Modules.Delete;
 using BogdaoTech.Application.Modules.UpdateMainInfo;
-using BogdaoTech.Domain.Shared;
 using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
-using System.Linq;
 
 namespace BogdaoTech.API.Controllers
 {
@@ -20,7 +17,7 @@ namespace BogdaoTech.API.Controllers
         [HttpPost]
         public async Task<ActionResult> Create(
             [FromServices] CreateModuleHandler handler,
-            [FromBody] CreateModuleRequest request,
+            [FromBody] CreateModuleCommand request,
             CancellationToken cancellationToken = default)
         {
             var result = await handler.HandlerAsync(request, cancellationToken);
@@ -37,20 +34,13 @@ namespace BogdaoTech.API.Controllers
         [HttpPut("{id:guid}/main-info")]
         public async Task<ActionResult> UpdateMainInfo(
             [FromRoute] Guid id,
-            [FromBody] UpdateMainInfoDto dto,
+            [FromBody] UpdateMainInfoRequest request,
             [FromServices] UpdateMainInfoHandler handler,
-            [FromServices] IValidator<UpdateMainInfoRequest> validator,
             CancellationToken cancellationToken = default)
         {
-            var request = new UpdateMainInfoRequest(id, dto);
+            var command = new UpdateMainInfoCommand(id, request.Title, request.Description);
 
-            var validationResult = await validator.ValidateAsync(request, cancellationToken);
-            if (validationResult.IsValid == false)
-            {
-                return validationResult.ToValidationErrorResponse();
-            }
-
-            var result = await handler.HandlerAsync(request, cancellationToken);
+            var result = await handler.HandlerAsync(command, cancellationToken);
             if (result.IsFailure)
             {
                 return result.Error.ToResponse();
@@ -63,10 +53,10 @@ namespace BogdaoTech.API.Controllers
         public async Task<ActionResult> Delete(
             [FromRoute] Guid id,
             [FromServices] DeleteModuleHandler handler,
-            [FromServices] IValidator<DeleteModuleRequest> validator,
+            [FromServices] IValidator<DeleteModuleCommand> validator,
             CancellationToken cancellationToken = default)
         {
-            var request = new DeleteModuleRequest(id);
+            var request = new DeleteModuleCommand(id);
 
             var validationResult = await validator.ValidateAsync(request, cancellationToken);
             if (validationResult.IsValid == false)
