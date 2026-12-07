@@ -1,11 +1,8 @@
 using BogdaoTech.API.Middlewares;
-using BogdaoTech.API.Validation;
 using BogdaoTech.Application;
 using BogdaoTech.Infrastructure;
-using FluentValidation.AspNetCore;
 using Serilog;
 using Serilog.Events;
-using SharpGrip.FluentValidation.AutoValidation.Mvc.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -30,6 +27,7 @@ builder.Services.AddSerilog();
 builder.Services
     .AddInfrastructure(builder.Configuration)
     .AddApplication();
+
 // builder.Services.AddFluentValidationAutoValidation(configuration =>
 // {
 //     configuration.OverrideDefaultResultFactoryWith<CustomResultFactory>();

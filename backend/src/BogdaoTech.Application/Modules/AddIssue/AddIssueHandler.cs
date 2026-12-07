@@ -16,7 +16,7 @@ namespace BogdaoTech.Application.Modules.AddIssue
         public AddIssueHandler(
             IFileProvider fileProvider, 
             IModulesRepository modulesRepository,
-            IUnitOfWork unitOfWork,
+            IApplicationDbContext unitOfWork,
             ILogger<AddIssueHandler> logger)
         {
             _fileProvider = fileProvider;
@@ -27,7 +27,7 @@ namespace BogdaoTech.Application.Modules.AddIssue
 
         private readonly IFileProvider _fileProvider;
         private readonly IModulesRepository _modulesRepository;
-        private readonly IUnitOfWork _unitOfWork;
+        private readonly IApplicationDbContext _unitOfWork;
         private readonly ILogger<AddIssueHandler> _logger;
 
         public async Task<Result<Guid, Error>> HandlerAsync(

@@ -1,4 +1,5 @@
 using BogdaoTech.API.Contracts;
+using BogdaoTech.API.Controllers.Modules.Requests;
 using BogdaoTech.API.Extensions;
 using BogdaoTech.API.Processors;
 using BogdaoTech.Application.Modules.AddIssue;
@@ -10,17 +11,15 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace BogdaoTech.API.Controllers
 {
-    //для взаимодействия с модулями
     public class ModulesController : ApplicationController
     {
-        //создание модуля
         [HttpPost]
         public async Task<ActionResult> Create(
             [FromServices] CreateModuleHandler handler,
-            [FromBody] CreateModuleCommand request,
+            [FromBody] CreateModuleRequest request,
             CancellationToken cancellationToken = default)
         {
-            var result = await handler.HandlerAsync(request, cancellationToken);
+            var result = await handler.HandlerAsync(request.ToCommand(), cancellationToken);
             if (result.IsFailure)
             {
                 return result.Error.ToResponse();
@@ -29,8 +28,6 @@ namespace BogdaoTech.API.Controllers
             return CreatedAtAction("", result.Value);
         }
 
-        //частичное обновление ресурса. В данном случае я пишу то, что
-        //я хоче конкретно обновить
         [HttpPut("{id:guid}/main-info")]
         public async Task<ActionResult> UpdateMainInfo(
             [FromRoute] Guid id,
@@ -57,12 +54,6 @@ namespace BogdaoTech.API.Controllers
             CancellationToken cancellationToken = default)
         {
             var request = new DeleteModuleCommand(id);
-
-            var validationResult = await validator.ValidateAsync(request, cancellationToken);
-            if (validationResult.IsValid == false)
-            {
-                return validationResult.ToValidationErrorResponse();
-            }
 
             var result = await handler.HandlerAsync(request, cancellationToken);
             if (result.IsFailure)
