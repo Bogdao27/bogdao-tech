@@ -1,4 +1,5 @@
-﻿using BogdaoTech.Application.Modules;
+﻿using BogdaoTech.Application.Database;
+using BogdaoTech.Application.Modules;
 using BogdaoTech.Infrastructure.Interceptors;
 using BogdaoTech.Infrastructure.Options;
 using BogdaoTech.Infrastructure.Repositories;
@@ -14,11 +15,11 @@ namespace BogdaoTech.Infrastructure
         public static IServiceCollection AddInfrastructure(
             this IServiceCollection services, IConfiguration configuration)
         {
-            services.AddScoped<ApplicationDbContext>();
-
             services.AddSingleton<SoftDeleteInterceptor>();
 
             services.AddScoped<IModulesRepository, ModulesRepository>();
+
+            services.AddScoped<IApplicationDbContext, ApplicationDbContext>();
 
             services.AddMinio(configuration);
 

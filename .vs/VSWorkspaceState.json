@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\src",
+    "\\backend\\src\\BogdaoTech.Application",
+    "\\backend\\src\\BogdaoTech.Application\\Extensions",
+    "\\backend\\src\\BogdaoTech.Application\\Modules",
+    "\\backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo",
+    "\\backend\\src\\BogdaoTech.Domain",
+    "\\backend\\src\\BogdaoTech.Domain\\Shared"
+  ],
+  "SelectedNode": "\\backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo\\UpdateMainInfoHandler.cs",
+  "PreviewInSolutionExplorer": false
+}

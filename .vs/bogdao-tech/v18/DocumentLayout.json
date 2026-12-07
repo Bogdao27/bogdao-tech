@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\bogdao-tech\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo\\UpdateMainInfoHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo\\UpdateMainInfoHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Application\\Extensions\\ValidationExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\BogdaoTech.Application\\Extensions\\ValidationExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Domain\\Shared\\ErrorList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\BogdaoTech.Domain\\Shared\\ErrorList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Domain\\Shared\\Error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\BogdaoTech.Domain\\Shared\\Error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ValidationExtensions.cs",
+              "DocumentMoniker": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Application\\Extensions\\ValidationExtensions.cs",
+              "RelativeDocumentMoniker": "backend\\src\\BogdaoTech.Application\\Extensions\\ValidationExtensions.cs",
+              "ToolTip": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Application\\Extensions\\ValidationExtensions.cs",
+              "RelativeToolTip": "backend\\src\\BogdaoTech.Application\\Extensions\\ValidationExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T08:49:06.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorList.cs",
+              "DocumentMoniker": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Domain\\Shared\\ErrorList.cs",
+              "RelativeDocumentMoniker": "backend\\src\\BogdaoTech.Domain\\Shared\\ErrorList.cs",
+              "ToolTip": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Domain\\Shared\\ErrorList.cs",
+              "RelativeToolTip": "backend\\src\\BogdaoTech.Domain\\Shared\\ErrorList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T08:32:09.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Error.cs",
+              "DocumentMoniker": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Domain\\Shared\\Error.cs",
+              "RelativeDocumentMoniker": "backend\\src\\BogdaoTech.Domain\\Shared\\Error.cs",
+              "ToolTip": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Domain\\Shared\\Error.cs",
+              "RelativeToolTip": "backend\\src\\BogdaoTech.Domain\\Shared\\Error.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T08:30:34.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateMainInfoHandler.cs",
+              "DocumentMoniker": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo\\UpdateMainInfoHandler.cs",
+              "RelativeDocumentMoniker": "backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo\\UpdateMainInfoHandler.cs",
+              "ToolTip": "D:\\Projects\\bogdao-tech\\backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo\\UpdateMainInfoHandler.cs",
+              "RelativeToolTip": "backend\\src\\BogdaoTech.Application\\Modules\\UpdateMainInfo\\UpdateMainInfoHandler.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA4wEIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T07:56:11.695Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ using Microsoft.EntityFrameworkCore.Storage;
 
 namespace BogdaoTech.Infrastructure;
 
-public class UnitOfWork : IUnitOfWork
+public class UnitOfWork : IApplicationDbContext
 {
     private readonly ApplicationDbContext _dbContext;
 
